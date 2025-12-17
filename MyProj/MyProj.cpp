@@ -8,6 +8,7 @@ int main()
     std::cout << "Hello World!\n";
     std::cout << "Fix New bug!\n";
     std::cout << "new Feature 2!\n";
+    std::cout << "conflict 2!\n";
 
 }
 
